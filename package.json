@@ -1,6 +1,6 @@
 {
   "name": "chunk-reload",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "Reload a browser tab once when a JavaScript chunk 404s after a deploy.",
   "type": "module",
   "license": "MIT",
@@ -21,9 +21,11 @@
     "vue-router",
     "react",
     "react-router",
+    "tanstack-router",
     "angular",
     "svelte",
     "sveltekit",
+    "nuxt",
     "version-check",
     "service-worker",
     "workbox"
