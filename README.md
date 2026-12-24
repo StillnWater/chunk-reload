@@ -510,6 +510,10 @@ One reload only covers a tab one deploy behind.
 9. Click the button again and confirm the page does not reload.
 10. Read `src/install.ts`.
 
+## Related package
+
+If a deploy serves a module script with a `text/html` or other unexpected MIME type (`Failed to load module script: Expected a JavaScript-or-Wasm module script but the server responded with a MIME type of "text/html"`), see the sister zero-dependency package [module-script-html](https://github.com/jeeem/module-script-html) and its open issues at https://github.com/jeeem/module-script-html/issues.
+
 ## Contributing
 
 Issues and pull requests are welcome at https://github.com/jeeem/chunk-reload.
