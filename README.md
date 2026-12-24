@@ -184,6 +184,8 @@ ignored. The adapter does not import Next.js or React at runtime. The examples
 were tested with Next.js 13.4 and 16.5. Next.js is an optional peer; older
 Next.js projects can continue using the core package without this adapter.
 
+See the [Next.js recovery guide](docs/nextjs.md) for both routers, deploy IDs, and recovery testing.
+
 ### Nuxt 3 and 4 (`chunk-reload/nuxt`)
 
 Nuxt reports failed lazy routes and components through its `app:chunkError` hook. Connect it in `app/plugins/chunk-reload.client.ts` (Nuxt 4) or `plugins/chunk-reload.client.ts` (Nuxt 3):
@@ -509,6 +511,10 @@ One reload only covers a tab one deploy behind.
 8. Confirm the page reloads and the line shows `Reload flag:` plus a value.
 9. Click the button again and confirm the page does not reload.
 10. Read `src/install.ts`.
+
+## Related package
+
+If a deploy serves a module script with a `text/html` or other unexpected MIME type (`Failed to load module script: Expected a JavaScript-or-Wasm module script but the server responded with a MIME type of "text/html"`), see the sister zero-dependency package [module-script-html](https://github.com/jeeem/module-script-html) and its open issues at https://github.com/jeeem/module-script-html/issues.
 
 ## Contributing
 
