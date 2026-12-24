@@ -344,6 +344,8 @@ const router = createRouter({
 
 It returns `true` when it reloads the tab, and shares the one-reload guard and options of the global installer. See the [TanStack Router recipe](docs/framework-recipes.md#tanstack-router). The adapter adds no dependencies.
 
+See the [TanStack Router guide](docs/tanstack-router.md) for router-wide and route-specific handling, options, and staging recovery tests.
+
 ### React helpers
 
 `chunk-reload/react` needs React 18 or newer. `react` is an optional peer dependency, so the core package and `chunk-reload/install` still have no dependencies.
